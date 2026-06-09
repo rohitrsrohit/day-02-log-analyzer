@@ -1,0 +1,50 @@
+2026-06-01 00:05:12 INFO  [auth] User login successful: user_id=1042 ip=192.168.1.10
+2026-06-01 00:07:33 INFO  [api] GET /api/v1/products 200 45ms
+2026-06-01 00:08:01 WARNING [db] Slow query detected: 1250ms SELECT * FROM orders WHERE status='pending'
+2026-06-01 00:09:15 ERROR [api] Database connection timeout after 30s — retrying (attempt 1/3)
+2026-06-01 00:09:45 ERROR [api] Database connection timeout after 30s — retrying (attempt 2/3)
+2026-06-01 00:10:15 ERROR [api] Database connection timeout after 30s — FAILED all retries
+2026-06-01 00:10:16 CRITICAL [db] Connection pool exhausted: 50/50 connections in use
+2026-06-01 00:10:20 INFO  [db] Reconnect successful after failover
+2026-06-01 01:02:44 INFO  [scheduler] Running daily cleanup job
+2026-06-01 01:03:10 INFO  [scheduler] Deleted 2340 expired session records
+2026-06-01 02:14:55 WARNING [auth] Failed login attempt: user=admin ip=10.0.0.55 (attempt 3/5)
+2026-06-01 02:15:10 WARNING [auth] Failed login attempt: user=admin ip=10.0.0.55 (attempt 4/5)
+2026-06-01 02:15:22 ERROR [auth] Account locked after 5 failed attempts: user=admin ip=10.0.0.55
+2026-06-01 03:00:00 INFO  [monitor] Health check passed: all services OK
+2026-06-01 04:12:30 ERROR [payments] Payment gateway REFUSED: card_id=7712 reason=insufficient_funds
+2026-06-01 04:13:01 INFO  [payments] Retry payment succeeded: card_id=7712
+2026-06-01 05:30:00 INFO  [cache] Redis cache hit ratio: 94.2%
+2026-06-01 06:00:01 INFO  [monitor] Health check passed: all services OK
+2026-06-01 07:22:10 WARNING [storage] Disk usage at 71% on /dev/sda1
+2026-06-01 08:00:00 INFO  [api] Peak hour traffic started: 320 req/min
+2026-06-01 08:01:44 ERROR [api] EXCEPTION NullPointerException at OrderController.java:142
+2026-06-01 08:01:44 ERROR [api] Stack trace: com.app.OrderController.process(OrderController.java:142)
+2026-06-01 08:02:00 INFO  [api] Circuit breaker tripped for order-service
+2026-06-01 08:05:30 INFO  [api] Circuit breaker reset — order-service recovered
+2026-06-01 09:15:00 INFO  [auth] User login successful: user_id=2205 ip=172.16.0.8
+2026-06-01 09:16:45 INFO  [api] POST /api/v1/orders 201 128ms
+2026-06-01 10:00:00 INFO  [monitor] Health check passed: all services OK
+2026-06-01 10:45:22 ERROR [email] SMTP connection REFUSED: host=smtp.internal port=587
+2026-06-01 10:45:23 WARNING [email] Falling back to secondary SMTP relay
+2026-06-01 10:46:00 INFO  [email] Email delivery via secondary relay: OK
+2026-06-01 11:30:10 WARNING [api] Rate limit approaching for ip=203.0.113.5 (95/100 req/min)
+2026-06-01 11:30:20 ERROR [api] Rate limit EXCEEDED for ip=203.0.113.5 — request REFUSED
+2026-06-01 12:00:00 INFO  [monitor] Health check passed: all services OK
+2026-06-01 13:20:44 FATAL [db] Replication lag exceeded 30s — switching to read-only mode
+2026-06-01 13:21:00 ERROR [db] Write operations FAILED: database in read-only mode
+2026-06-01 13:21:05 ERROR [api] 500 Internal Server Error: /api/v1/orders POST
+2026-06-01 13:22:10 INFO  [db] Replication caught up — restoring read-write mode
+2026-06-01 14:00:00 INFO  [monitor] Health check passed: all services OK
+2026-06-01 15:10:33 WARNING [cache] Redis memory usage at 80% — consider scaling
+2026-06-01 16:00:00 INFO  [monitor] Health check passed: all services OK
+2026-06-01 17:30:00 INFO  [api] Peak traffic ended: avg 180 req/min
+2026-06-01 18:00:00 INFO  [monitor] Health check passed: all services OK
+2026-06-01 19:45:10 ERROR [worker] Job queue TIMEOUT: task_id=8821 exceeded 60s limit
+2026-06-01 19:45:11 WARNING [worker] Requeueing failed task: task_id=8821 attempt=2
+2026-06-01 20:00:00 INFO  [monitor] Health check passed: all services OK
+2026-06-01 21:15:50 INFO  [auth] User logout: user_id=1042
+2026-06-01 22:00:00 INFO  [backup] Daily backup started
+2026-06-01 22:45:10 INFO  [backup] Daily backup completed: 4.2GB compressed
+2026-06-01 23:00:00 INFO  [monitor] Health check passed: all services OK
+2026-06-01 23:59:59 INFO  [api] Daily stats: 14200 requests, 99.2% success rate

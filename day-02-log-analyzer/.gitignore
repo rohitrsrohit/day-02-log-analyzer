@@ -1,0 +1,11 @@
+# Generated reports — not tracked
+reports/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp

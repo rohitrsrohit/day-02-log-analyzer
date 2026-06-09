@@ -1,0 +1,29 @@
+Jun  1 00:01:01 myserver CRON[1234]: (root) CMD (run-parts /etc/cron.hourly)
+Jun  1 00:05:00 myserver systemd[1]: Started Session 42 of user ubuntu.
+Jun  1 00:10:00 myserver kernel: [12345.678] eth0: renamed from veth3abc12
+Jun  1 01:00:01 myserver CRON[2001]: (root) CMD (run-parts /etc/cron.hourly)
+Jun  1 02:14:55 myserver sshd[3321]: Failed password for invalid user admin from 10.0.0.55 port 52411 ssh2
+Jun  1 02:15:10 myserver sshd[3322]: Failed password for invalid user admin from 10.0.0.55 port 52412 ssh2
+Jun  1 02:15:22 myserver sshd[3323]: error: maximum authentication attempts exceeded for invalid user admin from 10.0.0.55 port 52413 ssh2
+Jun  1 02:15:22 myserver sshd[3323]: Disconnecting invalid user admin 10.0.0.55 port 52413: Too many authentication failures
+Jun  1 03:00:01 myserver CRON[4001]: (root) CMD (run-parts /etc/cron.hourly)
+Jun  1 04:00:00 myserver systemd[1]: docker.service: Reloading.
+Jun  1 06:00:01 myserver CRON[5001]: (root) CMD (run-parts /etc/cron.hourly)
+Jun  1 07:22:10 myserver kernel: [78901.234] warning: possible circular locking dependency detected
+Jun  1 08:00:00 myserver systemd[1]: Starting Daily apt upgrade and clean activities...
+Jun  1 08:10:22 myserver apt[6612]: WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+Jun  1 09:00:01 myserver CRON[7001]: (root) CMD (run-parts /etc/cron.hourly)
+Jun  1 10:00:00 myserver sshd[8811]: Accepted publickey for ubuntu from 192.168.1.10 port 61022 ssh2
+Jun  1 10:45:22 myserver postfix[9001]: warning: hostname smtp.internal does not resolve to address 10.0.0.10
+Jun  1 10:45:22 myserver postfix[9002]: connect to smtp.internal[10.0.0.10]:587: Connection refused
+Jun  1 11:00:01 myserver CRON[9501]: (root) CMD (run-parts /etc/cron.hourly)
+Jun  1 12:00:00 myserver systemd[1]: Reloading.
+Jun  1 13:20:44 myserver mysql[10001]: [ERROR] InnoDB: The transaction log size is too large
+Jun  1 13:21:00 myserver mysql[10002]: [ERROR] Slave SQL: Error in the replication event read from the master
+Jun  1 13:21:05 myserver nginx[10101]: 2026/06/01 13:21:05 [error] 10101#0: *44 connect() failed (111: Connection refused)
+Jun  1 14:00:00 myserver systemd[1]: docker.service: Reloading.
+Jun  1 15:00:01 myserver CRON[11001]: (root) CMD (run-parts /etc/cron.hourly)
+Jun  1 19:45:10 myserver kernel: [234567.890] CRITICAL: Out of memory: Kill process 12234 (java) score 880 or sacrifice child
+Jun  1 22:00:00 myserver systemd[1]: Started Daily Backup Service.
+Jun  1 22:45:10 myserver rsync[13001]: sent 4,398,046,511 bytes received 1,242 bytes
+Jun  1 23:59:59 myserver systemd[1]: Stopping Daily Backup Service.
